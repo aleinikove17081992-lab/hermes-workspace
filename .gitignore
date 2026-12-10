@@ -1,0 +1,16 @@
+# Секреты и ключи НИКОГДА не попадают в git и бэкапы
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*secret*
+*token*
+*password*
+credentials*
+secrets/
+*.db
+*.sqlite
+*.sqlite3
+__pycache__/
+.DS_Store
